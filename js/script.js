@@ -5,7 +5,7 @@ const tasks = {
     4: "",
     5: "Käy kävelyllä 🚶",
     6: "Juo enemmän vettä 💧",
-    7: "!!!Rey ja Amritin syntymäpäivää!!!Paljon onnea!",
+    7: "<img src="image/kakku.png" alt="kakku" width="500"><br>!!!Rey ja Amritin syntymäpäivää!!!Paljon onnea!",
     8: "Auta jotakuta 🤝",
     9: "Kuuntele joululaulu 🎵",
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä ja, silloin jaetaan aina vuoden Nobel-palkinnot.',
