@@ -1,5 +1,5 @@
 const tasks = {
-    1: "🎅 Ho ho ho! Joulukuu on täällä! Laita joulumusiikki soimaan 🎁❄️",
+    1: '<img src="image/joulupukki.jpg" alt="joulupukki" width="500"><br>🎅 Ho ho ho! Joulukuu on täällä! Laita joulumusiikki soimaan 🎁❄️',
     2: "Hymyile kolmelle ihmiselle 😊",
     3: "Soita ystävälle 📞",
     4: "",
