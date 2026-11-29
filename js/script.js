@@ -11,7 +11,7 @@ const tasks = {
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä ja, silloin jaetaan aina vuoden Nobel-palkinnot.',
     11: "Lue kirjaa 10 minuuttia 📚",
     12: "Pidä pieni tauko ☕",
-    13: "Jouluelokuvahaaste: valitse jouluelokuva, tee herkkuja ja vietä rento leffailta 🎬",
+    13: '<img src="image/homealone.jpg" alt="homealone" width="500"><br> Jouluelokuvahaaste: valitse jouluelokuva, tee herkkuja ja vietä rento leffailta 🎬',
     14: "Kerro vitsi 😄",
     15: "Opettele uusi sana 📝",
     16: 'Pulma: 4 × 4?<br><input type="text" id="pulmaVastaus"><button onclick="tarkistaPulma()">Tarkista</button><div id="pulmaTulos"></div>',
