@@ -7,7 +7,7 @@ const tasks = {
     6: "Juo enemmän vettä 💧",
     7: '<img src="image/kakku.jpg" alt="kakku" width="500"><br>!!!Rey ja Amritin syntymäpäivää!!!Paljon onnea!',
     8: "Auta jotakuta 🤝",
-    9: "Kuuntele joululaulu 🎵",
+    9: '<img src="image/enkeli.jpg" alt="joulumeme" width="500"><br>9: '❄️ Haaste! Mene ulos ja tee yksi lumienkeli tai hyppää kolme kertaa hankeen! 😆''    
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä ja, silloin jaetaan aina vuoden Nobel-palkinnot.',
     11: "Lue kirjaa 10 minuuttia 📚",
     12: "Pidä pieni tauko ☕",
