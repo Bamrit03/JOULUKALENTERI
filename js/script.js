@@ -2,7 +2,7 @@ const tasks = {
     1: '<img src="image/joulupukki.jpg" alt="joulupukki" width="500"><br>🎅 Ho ho ho! Joulukuu on täällä! Laita joulumusiikki soimaan 🎁❄️',
     2: 'Hymyile kolmelle ihmiselle 😊',
     3: '<img src="image/joulumeme.jpg" alt="joulumeme" width="500"><br>Kun luulet että joululoma alkaa huomenna mutta opettaja antaa vielä yhden projektin 😂',
-    4: 'Tänään vietetään kansainvälistä gepardipäivää! 🐆 Gepardi on maailman nopein maaeläin.',
+    4: '<img src="image/gepardi.jpg" alt="gepardi" width="500"><br>Tänään vietetään kansainvälistä gepardipäivää! 🐆 Gepardi on maailman nopein maaeläin.',
     5: 'Käy kävelyllä 🚶',
     6: 'Juo enemmän vettä 💧',
     7: '<img src="image/kakku.jpg" alt="kakku" width="500"><br>🎉 Rey ja Amritin syntymäpäivä! Paljon onnea! 🎂',
