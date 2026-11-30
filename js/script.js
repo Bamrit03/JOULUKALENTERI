@@ -20,7 +20,7 @@ const tasks = {
     19: '<img src="image/piparkakku.jpg" alt="piparkakku" width="500"><br>🍪 Leivo jotain hyvää!',
     20: 'Käy ulkona 🌳',
     21: '<img src="image/poro.jpg" alt="poro" width="500"><br>🦌 Tiesitkö? Joulupukin porojen nimet ovat Rudolf, Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner ja Blitzen!',
-    22: '<img src="image/Talvipaivanseisaus.jpg" alt="Talvipäivänseisaus" width="500"><br>Talvipäivänseisaus on pohjoisella pallonpuoliskolla vuoden pimein päivä. Eli vuoden lyhin päivä ja pisin yö.',
+    22: '<img src="image/Talvipaivanseisaus.jpg" alt="Talvipaivanseisaus" width="500"><br>Talvipäivänseisaus on pohjoisella pallonpuoliskolla vuoden pimein päivä. Eli vuoden lyhin päivä ja pisin yö.',
     23: 'Kerro läheiselle että välität ❤️',
     24: 'Hyvää joulua! 🎅🎄'
 };
@@ -34,6 +34,7 @@ doors.forEach((door) => {
 
         door.classList.add("open");
         message.innerHTML = tasks[number];
+
         door.innerHTML = "🎁";
     });
 });
